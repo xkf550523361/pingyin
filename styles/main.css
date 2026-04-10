@@ -1,0 +1,34 @@
+.container {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;
+}
+
+h1 {
+  color: #ff6f61; /* Macaron color: coral */
+}
+
+p {
+  color: #6fb0d5; /* Macaron color: blue */
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+}
