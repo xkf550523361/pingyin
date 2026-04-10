@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Forest Themed Canvas</title>
+</head>
+<body>
+    <div id="canvas-container">
+        <canvas id="myCanvas" width="800" height="600"></canvas>
+    </div>
+    <script>
+        const canvas = document.getElementById('myCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Example: draw a forest with trees
+        function drawTree(x, y) {
+            ctx.fillStyle = '#8B4513'; // Brown color for the trunk
+            ctx.fillRect(x, y, 10, 40); // Draw trunk
+            ctx.fillStyle = '#228B22'; // Green color for the leaves
+            ctx.beginPath();
+            ctx.moveTo(x - 30, y);
+            ctx.lineTo(x + 5, y - 30);
+            ctx.lineTo(x + 40, y);
+            ctx.fill(); // Draw leaves
+        }
+        
+        function drawForest() {
+            for (let i = 0; i < 5; i++) {
+                const x = Math.random() * canvas.width;
+                const y = canvas.height - (Math.random() * 100);
+                drawTree(x, y);
+            }
+        }
+        
+        drawForest();
+    </script>
+</body>
+</html>
