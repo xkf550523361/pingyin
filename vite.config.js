@@ -1,10 +1,9 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  root: 'src',
+  base: '/pingyin/',
   build: {
-    outDir: '../dist',
-    loneEntry: 'index.html',
+    outDir: 'dist',
   },
   server: {
     port: 3000,
